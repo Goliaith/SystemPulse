@@ -1,0 +1,6 @@
+PyQt6>=6.6.0
+psutil>=5.9.0
+
+# Windows-only dependencies (ignored on Linux/macOS)
+wmi>=1.5.1          # Windows temperature + GPU sensors via Libre/OpenHardwareMonitor
+pywin32>=306        # Windows-only: Startup tab (Task Scheduler + Registry), single-instance mutex
